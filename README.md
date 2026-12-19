@@ -1,5 +1,4 @@
-[README(2).md](https://github.com/user-attachments/files/36599408/README.2.md)
-# Final-Project-Econ5200# Puerto Rico’s debt crisis and private employment
+# # Puerto Rico’s Debt Crisis and Private Employment
 
 Lucas Diiorio · ECON 5200 · Final consulting project
 
