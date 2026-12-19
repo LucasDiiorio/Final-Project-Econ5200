@@ -1,0 +1,15 @@
+{
+  "question": "Should DDEC prioritize municipalities by government employment share?",
+  "design": "Difference-in-differences",
+  "estimand": "High minus low exposure, post minus pre",
+  "estimate": -0.011130615014713102,
+  "se": 0.026377252089805972,
+  "unit": "log private jobs",
+  "n": 3696,
+  "municipalities": 77,
+  "critical": 1.9916726096446642,
+  "baseline": 15723.479044834306,
+  "threshold_pct": -3.0,
+  "pretrend_p": 0.024089160936227882,
+  "robustness_value": 0.022209246657544254
+}
