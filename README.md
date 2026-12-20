@@ -1,8 +1,6 @@
-[README.md](https://github.com/user-attachments/files/36622488/README.md)# Puerto Rico’s Debt Crisis and Private Employment
-
 **Lucas Diiorio** · ECON 5200 · Final Consulting Project · 2005–2016
 
-[Watch the five-minute presentation](https://youtu.be/8tRJ1bdU5uY) · [Explore the Streamlit dashboard](https://final-project-econ5200-tpgoeptrdqpytktlkifl5k.streamlit.app/) · [Run the analysis in Colab](https://colab.research.google.com/github/LucasDiiorio/Final-Project-Econ5200/blob/main/ECON5200_Puerto_Rico_Debt_Crisis_Analysis__1.ipynb) · [Peer Q&A](https://github.com/LucasDiiorio/Final-Project-Econ5200/issues)
+[Youtube Presentation](https://youtu.be/8tRJ1bdU5uY) · [Explore the Streamlit dashboard](https://final-project-econ5200-tpgoeptrdqpytktlkifl5k.streamlit.app/) · [Run the analysis in Colab](https://colab.research.google.com/github/LucasDiiorio/Final-Project-Econ5200/blob/main/ECON5200_Puerto_Rico_Debt_Crisis_Analysis__1.ipynb) · [Peer Q&A](https://github.com/LucasDiiorio/Final-Project-Econ5200/issues)
 
 ## Should government employment dependence determine recovery priorities?
 
